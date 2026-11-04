@@ -34,7 +34,7 @@ icon: material/numeric-6-box
 ## Cíl cvičení
 
 - Naučit se provádět řízenou klasifikaci na družicových datech
-- Porozumnět principu validování land cover produktů
+- (Porozumnět principu validování land cover produktů)
 
 <hr class="l1">
 
