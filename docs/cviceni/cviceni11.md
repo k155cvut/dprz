@@ -44,7 +44,7 @@ Výhodou radarových dat je možnost snímání zemského povrchu i za oblačné
 
 ### **Sentinel-1**
 
-Sentinel-1 je Copernicus mise zaměřená na snímání zemského povrchu pomocí mikrovlnného radaru s využitím **Synthetic Aperture Radar (SAR)**. Celkem byly do této chvíle vypuštěny 4 satelity, z nichž aktivní jsou 3.
+Sentinel-1 je Copernicus mise zaměřená na snímání zemského povrchu pomocí mikrovlnného radaru s využitím **Synthetic Aperture Radar (SAR)**. Celkem byly do této chvíle vypuštěny 4 satelity, z nichž aktivní jsou 2.
 
 <table>
   <thead>
@@ -58,7 +58,7 @@ Sentinel-1 je Copernicus mise zaměřená na snímání zemského povrchu pomoc�
     <tr>
       <td>Sentinel-1A</td>
       <td>3. 4. 2014</td>
-      <td>Ano</td>
+      <td>Ne</td>
     </tr>
     <tr>
       <td>Sentinel-1B</td>
